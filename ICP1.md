@@ -11,8 +11,12 @@ ICP1 Online Submission
 
 ![](https://raw.githubusercontent.com/AdityaVelugula/Mobile-Programming-2019/master/ICP1/Images/Image%202.jpg)
 
-### Home Screen
-
 ![](https://raw.githubusercontent.com/AdityaVelugula/Mobile-Programming-2019/master/ICP1/Images/Image%203.jpg)
 
-### Log
+### Home Screen
+
+![](https://raw.githubusercontent.com/AdityaVelugula/Mobile-Programming-2019/master/ICP1/Images/Image%204.jpg)
+
+### LogOut
+
+![](https://raw.githubusercontent.com/AdityaVelugula/Mobile-Programming-2019/master/ICP1/Images/Image%205.jpg)
