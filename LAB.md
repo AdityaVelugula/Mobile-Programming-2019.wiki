@@ -26,8 +26,7 @@ For designing Student Portal we have created a project in Angular CLI to generat
 ### SignIn
 Once the user is registered then user can Sign In using his credentials
 
-![SignIn](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/SSS.png)
-![SignIn](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Login_C.jpeg)
+![SignIn](https://https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/1.jpg)
 
 ### SignUp
 Upon displaying the student portal, the user have two options, either to SignIn into existing account or create a new account using SignUp. User details like Mail Id, Name and Number are used to register. 
