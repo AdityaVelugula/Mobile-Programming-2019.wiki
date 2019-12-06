@@ -25,38 +25,35 @@ For designing Student Portal we have created a project in Angular CLI to generat
 
 ### SignIn
 Once the user is registered then user can Sign In using his credentials
-
-![SignIn](https://https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/1.jpg)
+![Sign In](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/1.jpg)
 
 ### SignUp
-Upon displaying the student portal, the user have two options, either to SignIn into existing account or create a new account using SignUp. User details like Mail Id, Name and Number are used to register. 
-
-![SignUp](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/SS.png)
-![SignUp Code](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/SignUp_C.jpeg)
+Upon displaying the student portal, the user have two options, either to SignIn into existing account or create a new account using SignUp. User details like Mail Id is used to register. 
+![SignIn](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/2.jpeg)
+##Trying to login without registration
+![Sign IN error](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/3.jpeg)
 
 ### Profile
-User can find the student information like Name ,Contact Information and Adsress.
+![Account Creation](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/4.jpeg)
 
-![Profile I](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Profile%20I.jpeg)
-![Profile Code](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Student%20Profile%20C.jpeg)
-### Books
-By clicking on books option the user will be redirected to the UMKC book store.
 
-![Books I](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Books%20I.jpeg)
-![Code](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Side%20Bar%20C.jpeg)
-### Online Courses
-All the available courses to register are available here for the user. 
+### Created Activities in the APP
 
-![Course Image](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Overview_I.jpeg)
-![Course Code](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Courses%20Code.jpeg)
+https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/5.jpeg
+###APP Crashing Issue:
+![crashing error](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/6.jpeg)
+###Firebase connection:
+![Firebase connection](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/8.jpeg)
+###All the activities for the application are created . 
 
-### Video Lessons:
-Videos related to the courses are displayed over here so that the student can navigate to it easily for the reference. 
+![Activities](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/9.png)
 
-![](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Videoss.jpeg)
-![](https://github.com/AdityaVelugula/WebLab1/blob/master/Wiki%20Pictures/Video%20Lessons%20C.jpeg)
+###Layout Design of all the created activities
+https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/10.png
+
+
 ## Conclusion:
-Creating a Student Portal helped us with getting a real time experience in creating a web application.
+Creating a  whatsapp like chat application helped us with getting a real time experience in creating a Android application.
 
 ## Video Link:https://youtu.be/QDUqaKhFYCA
 
