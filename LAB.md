@@ -35,7 +35,8 @@ Upon displaying the student portal, the user have two options, either to SignIn 
 
 ### Profile
 ![Account Creation](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/4.jpeg)
-
+### Featured Created
+![Features](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/5.jpeg)
 ### APP Crashing Issue:
 ![crashing error](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/6.jpeg)
 ### Firebase connection:
