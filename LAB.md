@@ -36,19 +36,15 @@ Upon displaying the student portal, the user have two options, either to SignIn 
 ### Profile
 ![Account Creation](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/4.jpeg)
 
-
-### Created Activities in the APP
-
-https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/5.jpeg
-###APP Crashing Issue:
+### APP Crashing Issue:
 ![crashing error](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/6.jpeg)
-###Firebase connection:
+### Firebase connection:
 ![Firebase connection](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/8.jpeg)
-###All the activities for the application are created . 
+### All the activities for the application are created . 
 
 ![Activities](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/9.png)
 
-###Layout Design of all the created activities
+### Layout Design of all the created activities
 https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/10.png
 
 
