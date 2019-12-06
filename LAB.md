@@ -19,7 +19,7 @@ The main objective of the assignment is to create a Chat and Calling App with be
 
 ## Approache:
 
-For designing Student Portal we have created a project in Angular CLI to generate the components required for the portal.For the required features in the portal we have used components like html, CSS for responsive images, MongoDB for storing the data of users and type script for validations.
+For designing chatting and calling App we have created a project in Android Studio to generate the components required for the portal.For the required features in the portal we have used components like Firebase for storing the data of users and  for validations.
 
 ## Workflow:
 
@@ -30,7 +30,7 @@ Once the user is registered then user can Sign In using his credentials
 ### SignUp
 Upon displaying the student portal, the user have two options, either to SignIn into existing account or create a new account using SignUp. User details like Mail Id is used to register. 
 ![SignIn](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/2.jpeg)
-##Trying to login without registration
+## Trying to login without registration
 ![Sign IN error](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/3.jpeg)
 
 ### Profile
