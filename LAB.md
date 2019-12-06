@@ -46,14 +46,14 @@ Upon displaying the student portal, the user have two options, either to SignIn 
 ![Activities](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/9.png)
 
 ### Layout Design of all the created activities
-https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/10.png
+![](https://github.com/AdityaVelugula/Mobile-Programming-2019/blob/master/Lab/Screnshots/10.png)
 
 
 ## Conclusion:
 Creating a  whatsapp like chat application helped us with getting a real time experience in creating a Android application.
 
-## Video Link:https://youtu.be/QDUqaKhFYCA
+## Video Link:https://www.youtube.com/watch?v=qFn4tMVThbo&feature=youtu.be
 
-## GitHub Link: https://github.com/AdityaVelugula/WebLab1
+## GitHub Link: https://github.com/AdityaVelugula/Mobile-Programming-2019/tree/master/Lab
 
 
